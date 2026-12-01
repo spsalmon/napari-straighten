@@ -1,0 +1,10 @@
+name: napari-straighten
+display_name: Straighten
+contributions:
+  commands:
+    - id: napari-straighten.widget
+      python_name: napari_straighten._widget:StraightenWidget
+      title: Open Straighten widget
+  widgets:
+    - command: napari-straighten.widget
+      display_name: Straighten
