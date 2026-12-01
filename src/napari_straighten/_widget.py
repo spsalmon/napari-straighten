@@ -45,7 +45,7 @@ class StraightenWidget(QWidget):
         self.midline_combo = QComboBox()
         self.midline_combo.setToolTip("Shapes layer holding the midline path (last path is used).")
         self.new_midline_btn = QPushButton("New midline layer")
-        self.new_midline_btn.setToolTip("Create a Shapes layer and draw a path head->tail.")
+        self.new_midline_btn.setToolTip("Create a Shapes layer in polyline mode; click head->tail.")
 
         self.width_spin = QDoubleSpinBox()
         self.width_spin.setRange(1, 10000)
@@ -164,7 +164,7 @@ class StraightenWidget(QWidget):
         )
         self.midline_combo.setCurrentText(layer.name)
         self.viewer.layers.selection.active = layer
-        layer.mode = "add_path"
+        layer.mode = "add_polyline"  # click-by-click vertices (add_path is freehand)
         show_info("Click along the worm from head to tail; double-click or Esc to finish.")
 
     # ----------------------------------------------------------------- midline

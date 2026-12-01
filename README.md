@@ -19,7 +19,7 @@ pip install -e ".[dev]"               # this plugin (+ pytest, pytest-qt, ruff)
 
 1. Open your image, then *Plugins → Straighten*.
 2. Pick the **Layer** to straighten and click **New midline layer**. This creates a Shapes layer
-   `midline` in path mode, with the same pixel scale as the image.
+   `midline` in polyline mode, with the same pixel scale as the image.
 3. Click along the worm **from head to tail**, at least 4 points. Put the first and last points on
    the tips, because the straightened image starts and ends there. Double-click or press Esc to finish.
 4. The preview layer shows the fitted midline (yellow) and the band borders (cyan). Adjust

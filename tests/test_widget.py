@@ -12,6 +12,7 @@ def test_widget_preview_and_straighten(make_napari_viewer):
     w.new_midline_layer()
     midline = viewer.layers["midline"]
     assert w.midline_combo.currentText() == "midline"
+    assert midline.mode == "add_polyline"
     # the midline layer shares the image's scale, so its data coords are image px
     np.testing.assert_allclose(midline.scale, (0.5, 0.5))
     path = np.c_[np.full(6, 60.0), np.linspace(10, 110, 6)]
