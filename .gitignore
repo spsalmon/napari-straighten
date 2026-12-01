@@ -28,8 +28,17 @@ Thumbs.db
 # Local Claude Code settings
 .claude/settings.local.json
 
-# Exported panels from manual testing
+# Notebooks
+.ipynb_checkpoints/
+
+# Microscopy data and test outputs (never commit images)
 *.png
 *.tif
 *.tiff
+*.nd2
+*.czi
+*.zarr/
+*.npy
+*.npz
+*.pkl
 !docs/**/*.png
